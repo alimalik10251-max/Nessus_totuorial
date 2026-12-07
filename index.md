@@ -5,12 +5,12 @@ A comprehensive, step-by-step walkthrough for installing, configuring, and execu
 ---
 
 ## 📋 Table of Contents
-1. [Prerequisites & Lab Architecture](#1-prerequisites--lab-architecture)
-2. [Nessus Installation (Kali Linux & Debian)](#2-nessus-installation-kali-linux--debian)
-3. [Initial Web Activation Wizard](#3-initial-web-activation-wizard)
-4. [Configuring Scan Templates & Policies](#4-configuring-scan-templates--policies)
-5. [Running Your First Vulnerability Scan](#5-running-your-first-vulnerability-scan)
-6. [Analyzing the Dashboard & Reporting](#6-analyzing-the-dashboard--reporting)
+1. Prerequisites & Lab Architecture
+2. Nessus Installation (Kali Linux & Debian)
+3. Initial Web Activation Wizard
+4. Configuring Scan Templates & Policies
+5. Running Your First Vulnerability Scan
+6. Analyzing the Dashboard & Reporting
 
 ---
 
@@ -27,6 +27,7 @@ Before beginning, ensure your host machine has at least **4GB RAM** allocated to
 
 ### Step 1: Download the Package
 Navigate to the [Official Tenable Downloads Directory](https://tenable.com). Select **Linux-Debian-amd64** to download the official `.deb` installation file.
+
 
 ### Step 2: Unpack and Install via CLI
 Open your terminal window inside the folder where your package was saved and run:
