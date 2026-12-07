@@ -28,6 +28,10 @@ Before beginning, ensure your host machine has at least **4GB RAM** allocated to
 ### Step 1: Download the Package
 Navigate to the [Official Tenable Downloads Directory](https://tenable.com). Select **Linux-Debian-amd64** to download the official `.deb` installation file.
 
+<p align="center">
+  <img src="down-page.png" alt="Download Page" width="600">
+</p>
+
 
 ### Step 2: Unpack and Install via CLI
 Open your terminal window inside the folder where your package was saved and run:
